@@ -55,7 +55,7 @@ cattrs==26.1.0
     # via
     #   statmake
     #   ufolib2
-certifi==2026.2.25
+certifi==2026.10.18
     # via
     #   requests
     #   selenium
